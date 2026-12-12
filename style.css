@@ -1,0 +1,46 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    background: #f4f6f8;
+    color: #222;
+}
+
+.header {
+    background: #24292f;
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.container { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+.card img { max-width: 100%; height: auto; border-radius: 8px; margin: 1rem 0; }
+
+button {
+    background: #0969da;
+    color: #fff;
+    border: none;
+    padding: .6rem 1.4rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+button:hover { background: #0860ca; }
+
+.footer { text-align: center; padding: 2rem; color: #666; }
+
+/* Адаптив: мобильные */
+@media (max-width: 600px) {
+    .header { padding: 1.2rem .5rem; }
+    .header h1 { font-size: 1.4rem; }
+    .card { padding: 1rem; }
+}
